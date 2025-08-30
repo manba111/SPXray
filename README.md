@@ -1,0 +1,2 @@
+# SPXray
+SPXray是一个X光违禁品检测的平衡的数据集，该数据集由两个公开X射线数据集SIXray和PIDray合并而成
