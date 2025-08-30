@@ -1,0 +1,6 @@
+path: /nfs/home/zhangsonglin/Xray_Prohibited_prediction/Yolov8_Xray/ultralytics/datasets/SPXray
+train: ./images/train
+val: ./images/val
+test: ./images/test
+nc: 12
+names: ['Baton', 'Plier', 'Hammer', 'Powerbank', 'Scissors', 'Wrench', 'Gun', 'Bullet', 'Sprayer', 'HandCuffs', 'Knife', 'Lighter']

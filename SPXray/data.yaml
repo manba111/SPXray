@@ -1,0 +1,18 @@
+names:
+- Baton
+- Pliers
+- Hammer
+- Powerbank
+- Scissors
+- Wrench
+- Gun
+- Bullet
+- Sprayer
+- HandCuffs
+- Knife
+- Lighter
+nc: 12
+path: /nfs/home/zhangsonglin/Xray_Prohibited_prediction/Yolov8_Xray/ultralytics/datasets/SPXray_final_raw
+val: SPXray/images/val
+test: SPXray/images/test
+train: SPXray/images/train
